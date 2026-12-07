@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Timetable</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p id="today" class="today"></p>
+    <h1 id="title">Timetable</h1>
+    <p id="auto-note" class="note"></p>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Edition">
+    <button role="tab" data-ed="exam">Exam</button>
+    <button role="tab" data-ed="normal">Normal</button>
+    <button role="tab" data-ed="holiday">Holiday</button>
+  </nav>
+
+  <section id="rules" class="rules" aria-label="Rules for today"></section>
+
+  <section id="now" class="now" aria-live="polite"></section>
+
+  <ol id="list" class="list"></ol>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
